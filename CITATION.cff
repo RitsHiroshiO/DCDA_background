@@ -29,9 +29,7 @@ version: "1.0.0"
 date-released: "2026-12-07"
 url: "https://github.com/RitsHiroshiO/DCDA_background"
 repository-code: "https://github.com/RitsHiroshiO/DCDA_background"
-license:
-  - MIT
-  - CC-BY-4.0
+license: MIT
 abstract: "Background theory of DCDA in a 3D stress field: the in-plane differential stress, borehole breakout and core discing for every borehole direction (MATLAB course material, Session 1 of the DCDA course, 27 November 2026)."
 keywords:
   - "DCDA"
