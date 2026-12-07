@@ -22,7 +22,7 @@ In a South African gold mine, Ogasawara et al. (2024) constrained the 3D stress 
 
 ## Repositories of this course
 
-| Session | Repository | Folder (also in the zip file) | Content | Run first |
+| Session | Repository | Folder | Content | Run first |
 | --- | --- | --- | --- | --- |
 | 1 | [DCDA_background](https://github.com/RitsHiroshiO/DCDA_background) | `DCDA_background` | How the DCDA differential stress, borehole breakout and core discing change with borehole direction in a 3D stress field. No input data is needed | `S1_Discussion1_…m` to `S1_Discussion4_…m` |
 | 2 | [DCDA_single_core_screening](https://github.com/RitsHiroshiO/DCDA_single_core_screening) | `Single_core_screening` | Fitting and screening of the sections of a single core, with your reasons for each exclusion recorded. Example core: `Synthetic_47mm.xlsx` (synthetic data) | `S2_Main_screening.m` (`S2_Util_csv_to_xlsx.m` collects the CSV files of the measurement system into one XLSX file per core) |
@@ -47,13 +47,14 @@ Versions until November 2026 used the same names, such as `course_params.m`, in 
 
 ## How to use
 
-1. Download the repository (**Code > Download ZIP**), or download the zip file of the session.
+1. Download the repository (**Code > Download ZIP**).
 2. Unzip the file.
 3. Make the session folder (`DCDA_background`, `Single_core_screening` or `3Dinversion`) your MATLAB current folder.
 4. Open `S1_How_to_use.md`, `S2_How_to_use.md` or `S3_How_to_use.md` in that folder and follow the steps.
 
 ## Requirements
 
+- PC screen resolution of 1600 x 900 (HD+) or better is recommended. On a 1366 x 768 screen, parts of some figure windows go off the screen.
 - MATLAB R2020b or later for all sessions (the code uses `subtitle`, `tiledlayout`, `exportgraphics` and the `VariableNamingRule` option of `readtable`). The Session 2 code was run on MATLAB R2026a.
 - The Statistics and Machine Learning Toolbox is needed for Session 2 (`fitlm`, `predict`) and Session 3 (`fitnlm`, `normplot`, `statset`). Session 1 does not need any toolbox.
 - If you do not have a MATLAB license (for example, you create a MathWorks account with a Gmail or iCloud address), you can use MATLAB Online Basic for free. MATLAB Online Basic includes the Statistics and Machine Learning Toolbox, and the code runs on it, with these limits:
@@ -76,7 +77,7 @@ This repository uses two licenses.
 | Code: MATLAB files (`.m`, `.mlx`) and the Python scripts that draw the flowcharts | MIT License | [`LICENSE`](LICENSE) |
 | Text, figures and data: `.md` files (except `LICENSE` files), flowcharts (`.png`), data files (`.csv`, `.xlsx`) | Creative Commons Attribution 4.0 International (CC BY 4.0) | [`LICENSE-CC-BY-4.0`](LICENSE-CC-BY-4.0) |
 
-The header of each `.m` file points to this repository (README.md and CITATION.cff) and has the line `SPDX-License-Identifier: MIT`. Each session folder (and its zip file) also contains a copy of `LICENSE`, named `S1_LICENSE`, `S2_LICENSE` or `S3_LICENSE`, and `LICENSE-CC-BY-4.0`.
+The header of each `.m` file points to this repository (README.md and CITATION.cff) and has the line `SPDX-License-Identifier: MIT`. Each session folder also contains a copy of `LICENSE`, named `S1_LICENSE`, `S2_LICENSE` or `S3_LICENSE`, and `LICENSE-CC-BY-4.0`.
 
 You may use, change and share the material, also for commercial work, if you give credit as in "How to cite".
 
